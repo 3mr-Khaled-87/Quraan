@@ -3,6 +3,7 @@
     position: fixed;
     z-index: 999;
     width: 100%;
+    top: 0;
     font-family: 'Amiri', serif;
 }
 
@@ -151,6 +152,7 @@ body{
 
 .main{
     padding: 10%;
+    margin-top: 100px;
 }
 
 .name {
